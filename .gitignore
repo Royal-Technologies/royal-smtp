@@ -1,4 +1,4 @@
-# IDE & Editors
+﻿# IDE & Editors
 .idea/
 .vscode/
 *.sublime-project
@@ -74,3 +74,8 @@ coverage/
 /debug/
 /backups/
 *.sql
+# AI Agent Rules & Local Instructions
+AGENTS.md
+GEMINI.md
+INSTRUCTIONS.md
+.agents/
