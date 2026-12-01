@@ -24,7 +24,7 @@ jobs:
       - name: Extract Plugin Version
         id: get_version
         run: |
-          VERSION=$(grep -i "Version:" royal-smtp.php | head -1 | awk -F': ' '{print $2}' | tr -d '\r\n ')
+          VERSION=$(grep -i "Version:" royal-smtp.php | head -1 | sed -E 's/.*[Vv]ersion:[[:space:]]*//' | tr -d '\r\n ')
           echo "Detected version: $VERSION"
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           
@@ -44,6 +44,12 @@ jobs:
                     --exclude='build_dir' \
                     --exclude='dist' \
                     --exclude='package' \
+                    --exclude='scratch' \
+                    --exclude='tests' \
+                    --exclude='AGENTS.md' \
+                    --exclude='GEMINI.md' \
+                    --exclude='INSTRUCTIONS.md' \
+                    --exclude='.agents*' \
                     --exclude='*.zip' \
                     --exclude='*.bat' \
                     ./ build_dir/royal-smtp/
