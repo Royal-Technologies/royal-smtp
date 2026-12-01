@@ -1,5 +1,5 @@
 {
-    "version":  "26.12.01",
+    "version":  "26.12.01.1",
     "homepage":  "https://github.com/Royal-Technologies/royal-smtp",
     "download_url":  "https://github.com/Royal-Technologies/royal-smtp/releases/latest/download/royal-smtp.zip",
     "requires":  "5.8",
@@ -15,6 +15,6 @@
               },
     "sections":  {
                      "description":  "Royal SMTP is a 100% FREE, powerful WordPress SMTP mailer plugin with email logging, queue system, SweetAlert2 alerts, auto-updates, and instant presets for Gmail, Zoho Mail, Zoho ZeptoMail, Outlook, SendGrid, and custom SMTP servers without extra plugins.",
-                     "changelog":  "\u003cul\u003e\n\t\u003cli\u003e\u003cstrong\u003e26.12.01:\u003c/strong\u003e Improved GitHub auto-updater to support WP-Cron background updates, GitHub Releases API detection with manifest fallback, 12-hour transient caching, SSL verification, extracted folder slug normalization, Update URI protection, and a manual Check for Updates action link.\u003c/li\u003e\n\t\u003cli\u003e\u003cstrong\u003e26.01.19:\u003c/strong\u003e GitHub Releases \u0026amp; WordPress Auto-Update integration. Added Zoho ZeptoMail auto-connect preset with prefilled credentials. Enhanced direct connection support for Gmail and Zoho Mail without 3rd party plugins. 100% Free \u0026amp; Open Source branding.\u003c/li\u003e\n\u003c/ul\u003e"
+                     "changelog":  "\u003cul\u003e\n\t\u003cli\u003e\u003cstrong\u003e26.12.01.1:\u003c/strong\u003e Redesigned the About tab with a modern developer and contact spotlight card and updated GitHub README with official Royal Technologies contact details.\u003c/li\u003e\n\t\u003cli\u003e\u003cstrong\u003e26.12.01:\u003c/strong\u003e Improved GitHub auto-updater to support WP-Cron background updates, GitHub Releases API detection with manifest fallback, 12-hour transient caching, SSL verification, extracted folder slug normalization, Update URI protection, and a manual Check for Updates action link.\u003c/li\u003e\n\t\u003cli\u003e\u003cstrong\u003e26.01.19:\u003c/strong\u003e GitHub Releases \u0026amp; WordPress Auto-Update integration. Added Zoho ZeptoMail auto-connect preset with prefilled credentials. Enhanced direct connection support for Gmail and Zoho Mail without 3rd party plugins. 100% Free \u0026amp; Open Source branding.\u003c/li\u003e\n\u003c/ul\u003e"
                  }
 }

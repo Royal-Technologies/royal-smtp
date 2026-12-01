@@ -5,6 +5,14 @@ All notable changes to Royal SMTP will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [26.12.01.1] - 2026-12-01
+
+### Improved
+- Redesigned the plugin About tab with a hero badge header, refreshed card layout, and structured Royal Technologies contact cards
+- Added a styled Developer & Contact section to `README.md` with address, email, website, and phone details
+
+---
+
 ## [26.12.01] - 2026-12-01
 
 ### Fixed

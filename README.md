@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Royal-Technologies/royal-smtp"><img src="https://img.shields.io/badge/version-26.12.01-blue.svg" alt="Version"></a>
+  <a href="https://github.com/Royal-Technologies/royal-smtp"><img src="https://img.shields.io/badge/version-26.12.01.1-blue.svg" alt="Version"></a>
   <img src="https://img.shields.io/badge/Price-100%25%20Free%20Forever-brightgreen.svg" alt="100% Free">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--2.0%2B-green.svg" alt="License"></a>
   <img src="https://img.shields.io/badge/WordPress-5.8%2B-blue.svg" alt="WordPress">
@@ -130,10 +130,46 @@ Royal SMTP includes native update checking via GitHub. When a new version is rel
 
 ---
 
+## 🏢 Developer & Contact
+
+<div align="center">
+
+<h3>Royal Technologies</h3>
+<p><em>Professional Web Development, WordPress Plugins &amp; Software Solutions</em></p>
+
+<table>
+  <tr>
+    <th align="left">📍 Address</th>
+    <td align="left">D - 408, Housing Estate, Kushtia -7000</td>
+  </tr>
+  <tr>
+    <th align="left">📧 Email</th>
+    <td align="left"><a href="mailto:info@royaltechbd.com">info@royaltechbd.com</a></td>
+  </tr>
+  <tr>
+    <th align="left">🌐 Website</th>
+    <td align="left"><a href="https://www.royaltechbd.com">https://www.royaltechbd.com</a></td>
+  </tr>
+  <tr>
+    <th align="left">📱 Phone</th>
+    <td align="left"><a href="tel:01552333272">01552333272</a></td>
+  </tr>
+</table>
+
+<br>
+
+<a href="https://www.royaltechbd.com"><img src="https://img.shields.io/badge/Website-royaltechbd.com-1d4ed8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+<a href="mailto:info@royaltechbd.com"><img src="https://img.shields.io/badge/Email-info%40royaltechbd.com-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="tel:01552333272"><img src="https://img.shields.io/badge/Phone-01552333272-d97706?style=for-the-badge" alt="Phone"></a>
+
+</div>
+
+---
+
 ## 📄 License & Credits
 
 - **License:** GPL-2.0+ (100% Free & Open Source)
-- **Author:** [Royal Technologies](https://royaltechbd.com)
+- **Developer:** [Royal Technologies](https://www.royaltechbd.com)
 - **Repository:** [https://github.com/Royal-Technologies/royal-smtp](https://github.com/Royal-Technologies/royal-smtp)
 
-**Made with ❤️ by Royal Technologies**
+<p align="center"><strong>Made with ❤️ by <a href="https://www.royaltechbd.com">Royal Technologies</a></strong></p>

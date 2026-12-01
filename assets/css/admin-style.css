@@ -649,67 +649,129 @@
 }
 
 /* ===== About Page ===== */
+.royal-smtp-about-container {
+    max-width: 1120px;
+}
+
 .royal-smtp-about-header {
     display: flex;
     align-items: center;
-    gap: 20px;
-    padding: 30px;
-    background: linear-gradient(135deg, var(--royal-primary) 0%, var(--royal-primary-dark) 100%);
-    border-radius: var(--royal-radius);
+    gap: 24px;
+    padding: 32px;
+    background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 60%, #0f172a 100%);
+    border-radius: 12px;
     color: var(--royal-white);
-    margin-bottom: 25px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
 }
 
-.royal-smtp-about-header>.dashicons {
-    font-size: 64px;
-    width: 64px;
-    height: 64px;
-    background: rgba(255, 255, 255, 0.2);
-    border-radius: 50%;
-    padding: 15px;
-    box-sizing: content-box;
+.royal-smtp-about-logo-wrap {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+.royal-smtp-about-logo {
+    width: 68px;
+    height: 68px;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+}
+
+.royal-smtp-about-hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.royal-smtp-about-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .royal-smtp-about-title {
     font-size: 28px;
-    font-weight: 600;
-    margin: 0 0 5px;
+    font-weight: 700;
+    margin: 0;
     color: #fff;
+    letter-spacing: -0.02em;
+}
+
+.royal-smtp-about-version,
+.royal-smtp-about-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
 }
 
 .royal-smtp-about-version {
     background: rgba(255, 255, 255, 0.2);
-    padding: 4px 12px;
-    border-radius: 20px;
-    font-size: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+}
+
+.royal-smtp-about-badge {
+    background: rgba(16, 185, 129, 0.22);
+    border: 1px solid rgba(110, 231, 183, 0.45);
+    color: #d1fae5;
+}
+
+.royal-smtp-about-tagline {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 680px;
 }
 
 .royal-smtp-about-section {
     background: var(--royal-white);
-    border: 1px solid var(--royal-border);
-    border-radius: var(--royal-radius);
-    padding: 20px 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px 26px;
     margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
 }
 
 .royal-smtp-about-section h3 {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin: 0 0 15px;
+    margin: 0 0 16px;
     font-size: 16px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.royal-smtp-about-section h3 .dashicons {
     color: var(--royal-primary);
 }
 
 .royal-smtp-about-section p {
     margin: 0;
-    line-height: 1.7;
-    color: #50575e;
+    line-height: 1.75;
+    color: #475569;
+    font-size: 14px;
 }
 
 .royal-smtp-feature-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
     gap: 12px;
 }
 
@@ -718,10 +780,19 @@
     align-items: center;
     gap: 10px;
     padding: 12px 15px;
-    background: var(--royal-light);
-    border-radius: var(--royal-radius);
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
     font-size: 13px;
     font-weight: 500;
+    color: #1e293b;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.royal-smtp-feature-item:hover {
+    transform: translateY(-2px);
+    border-color: #93c5fd;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
 }
 
 .royal-smtp-feature-item .dashicons {
@@ -736,91 +807,168 @@
 
 .provider-tag {
     padding: 6px 14px;
-    background: var(--royal-light);
-    border-radius: 20px;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
     font-size: 13px;
-    color: #50575e;
+    font-weight: 500;
+    color: #334155;
 }
 
 .royal-smtp-developer-card {
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-    border: 1px solid var(--royal-border);
-    border-radius: var(--royal-radius);
-    padding: 25px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 32px 26px 26px;
     text-align: center;
     margin-bottom: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
 }
 
-.royal-smtp-developer-card h3 {
-    margin: 0 0 10px;
-    font-size: 18px;
+.royal-smtp-developer-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.royal-smtp-developer-badge .dashicons {
+    font-size: 15px;
+    width: 15px;
+    height: 15px;
 }
 
 .royal-smtp-developer-card .company-name {
-    font-size: 20px;
-    font-weight: 600;
-    color: var(--royal-primary);
-    margin: 0 0 5px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
 }
 
 .royal-smtp-developer-card .company-desc {
-    margin: 0;
-    color: var(--royal-gray);
+    margin: 0 0 24px;
+    color: #64748b;
+    font-size: 14px;
 }
 
 .royal-smtp-contact-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    margin-bottom: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    text-align: left;
 }
 
 .royal-smtp-contact-card {
-    padding: 20px;
-    border-radius: var(--royal-radius);
-    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top-width: 3px;
+    border-radius: 12px;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
 }
 
-.royal-smtp-contact-card.website {
-    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
-}
-
-.royal-smtp-contact-card.email {
-    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
-}
-
-.royal-smtp-contact-card.phone {
-    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+.royal-smtp-contact-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.07);
 }
 
 .royal-smtp-contact-card.address {
-    background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+    border-top-color: #6366f1;
+}
+
+.royal-smtp-contact-card.email {
+    border-top-color: #10b981;
+}
+
+.royal-smtp-contact-card.website {
+    border-top-color: #2563eb;
+}
+
+.royal-smtp-contact-card.phone {
+    border-top-color: #f59e0b;
+}
+
+.royal-smtp-contact-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.royal-smtp-contact-card.address .royal-smtp-contact-icon {
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+.royal-smtp-contact-card.email .royal-smtp-contact-icon {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.royal-smtp-contact-card.website .royal-smtp-contact-icon {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.royal-smtp-contact-card.phone .royal-smtp-contact-icon {
+    background: #fffbeb;
+    color: #d97706;
 }
 
 .royal-smtp-contact-card h4 {
-    margin: 0 0 10px;
-    font-size: 14px;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
 }
 
 .royal-smtp-contact-card a {
-    color: var(--royal-primary);
+    color: #0f172a;
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 600;
+    font-size: 14px;
+    word-break: break-word;
+    transition: color 0.15s ease;
+}
+
+.royal-smtp-contact-card a:hover {
+    color: var(--royal-primary);
+    text-decoration: underline;
 }
 
 .royal-smtp-contact-card p {
     margin: 0;
-    font-size: 13px;
-    color: #50575e;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0f172a;
     line-height: 1.5;
 }
 
 .royal-smtp-footer-text {
     text-align: center;
-    padding: 20px;
-    color: var(--royal-gray);
+    padding: 18px;
+    color: #64748b;
     font-size: 13px;
-    border-top: 1px solid var(--royal-border);
+    border-top: 1px solid #e2e8f0;
 }
 
 /* ===== Responsive ===== */
@@ -846,5 +994,13 @@
     .royal-smtp-about-header {
         flex-direction: column;
         text-align: center;
+    }
+
+    .royal-smtp-about-title-row {
+        justify-content: center;
+    }
+
+    .royal-smtp-contact-grid {
+        grid-template-columns: 1fr;
     }
 }

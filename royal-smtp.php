@@ -3,7 +3,7 @@
  * Plugin Name:       Royal SMTP
  * Plugin URI:        https://royaltechbd.com/royal-smtp
  * Description:       A powerful WordPress SMTP mailer plugin with email logging, queue system, multiple providers, and SweetAlert2 notifications.
- * Version:           26.12.01
+ * Version:           26.12.01.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Royal Technologies
@@ -29,7 +29,7 @@ if ( ! defined( 'ROYAL_SMTP_VERSION' ) ) {
     if ( ! empty( $plugin_data['version'] ) ) {
         define( 'ROYAL_SMTP_VERSION', $plugin_data['version'] );
     } else {
-        define( 'ROYAL_SMTP_VERSION', '26.12.01' );
+        define( 'ROYAL_SMTP_VERSION', '26.12.01.1' );
     }
 }
 define( 'ROYAL_SMTP_FILE', __FILE__ );
